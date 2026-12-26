@@ -13,7 +13,7 @@ jobs:
         with:
           gradle-version: '8.9'
       - run: |
-          unzip Onyx-stage1.zip
+          unzip "Onyx-stage1 (1).zip"
           cd Onyx
           sed -i 's#mavenCentral()#maven("https://maven-central.storage-download.googleapis.com/maven2/")#g' settings.gradle.kts
           gradle assembleDebug
